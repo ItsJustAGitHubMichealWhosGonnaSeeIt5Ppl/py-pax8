@@ -197,6 +197,8 @@ class ProductPricing(Pax8Resource):
         "type": en.PricingType,
         "rates": List[ProductRate],
     }
+    productId: str
+    productName: str
     billingTerm: en.BillingTerm
     commitmentTerm: str = None
     commitmentTermInMonths: int = None
@@ -277,6 +279,7 @@ class Subscription(Pax8Resource):
     price: int
     billingTerm: en.BillingTerm
     partnerCost: float
+    vendorSubscriptionId: str = None
     commitment: CommitmentTerm = None
     endDate: date = None
     updatedDate: date = None

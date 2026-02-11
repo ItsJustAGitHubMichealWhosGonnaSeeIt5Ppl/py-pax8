@@ -4,7 +4,7 @@ This is some module information
 .. include:: ../../README.md
 """
 from abc import abstractmethod, ABC
-from typing import List
+from typing import List, Optional
 from .rest import RestClient
 from . import types as t
 from . import filters as fi
